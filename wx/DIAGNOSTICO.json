@@ -3,71 +3,21 @@
  "tamanho_chave": 40,
  "tentativas": [
   {
-   "url": "https://api-redemet.decea.mil.br/mensagens/metar/SBCG?api_key=***",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"2e3a01676d436c615854a0230c5d366d\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.mil.br/mensagens/metar/SBCG?api_key=***&data_ini=2026122614&data_fim=2026122620",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"7bbf5b792e00ac61eafe9c5d46272a10\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.mil.br/mensagens/metar/SBCG",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"4ba1eb4898ebeb460e7a2c3ec353577b\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.mil.br/mensagens/metar/SBCG?data_ini=2026122614&data_fim=2026122620",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"1a9974747b44714878a71b76be947232\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.gov.br/mensagens/metar/SBCG?api_key=***",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"8c738d34aceb7e5e9234846220397a66\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.gov.br/mensagens/metar/SBCG?api_key=***&data_ini=2026122614&data_fim=2026122620",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"38dfcd44fd4cf430837b8d1ca161db17\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.gov.br/mensagens/metar/SBCG",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"df3c4873abcde57ceb742b7d6fa00f71\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.gov.br/mensagens/metar/SBCG?data_ini=2026122614&data_fim=2026122620",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"75b57a1ee7e43e1d038e1632902d1535\"\n}"
-  },
-  {
    "url": "https://aviationweather.gov/api/data/metar?ids=SBCG,SBDB,SBCR,SBPP,SBDO,SBTG,SBCY,SBRD,SBAT,SBBR,SBAN,SBGO,SBCN,SBUL,SBUR,SBRP,SBSR,SBBU,SBYS,SBKP,SBGR,SBSP,SBMT,SBSJ,SBGW,SBTA,SBGL,SBRJ,SBAF,SBSC,SBJF,SBCF,SBBH,SBMK,SBIP,SBGV,SBVT,SBPS,SBIL,SBVC,SBLE,SBSV,SBAR,SBMO,SBPL,SBRF,SBKG,SBJP,SBJU,SBNT,SBMS,SBFZ,SBTE,SBPB,SBSL,SBIZ,SBMA,SBCJ,SBPJ,SBBE,SBSN,SBHT,SBMQ,SBEG,SBTF,SBTT,SBBV,SBPV,SBJI,SBVH,SBRB,SBCZ,SBCT,SBLO,SBMG,SBCA,SBTD,SBGU,SBFI,SBFL,SBJV,SBNF,SBCH,SBLJ,SBCM,SBPA,SBCX,SBPF,SBSM,SBUG,SBBG,SBPK,SBFN&format=json",
    "http": 200,
-   "trecho": "[{\"icaoId\":\"SBAF\",\"receiptTime\":\"2026-12-26T20:10:17.835Z\",\"obsTime\":1798315200,\"reportTime\":\"2026-12-26T20:00:00.000Z\",\"temp\":36,\"dewp\":24,\"wdir\":200,\"wspd\":8,\"visib\":\"6+\",\"altim\":1007,\"qcField\":0,\"m"
+   "trecho": "[{\"icaoId\":\"SBAN\",\"receiptTime\":\"2026-12-27T00:10:23.060Z\",\"obsTime\":1798329600,\"reportTime\":\"2026-12-27T00:00:00.000Z\",\"temp\":23,\"dewp\":18,\"wdir\":300,\"wspd\":2,\"visib\":\"6+\",\"altim\":1019,\"qcField\":0,\"w"
   },
   {
    "url": "https://aviationweather.gov/api/data/taf?ids=SBCG,SBDB,SBCR,SBPP,SBDO,SBTG,SBCY,SBRD,SBAT,SBBR,SBAN,SBGO,SBCN,SBUL,SBUR,SBRP,SBSR,SBBU,SBYS,SBKP,SBGR,SBSP,SBMT,SBSJ,SBGW,SBTA,SBGL,SBRJ,SBAF,SBSC,SBJF,SBCF,SBBH,SBMK,SBIP,SBGV,SBVT,SBPS,SBIL,SBVC,SBLE,SBSV,SBAR,SBMO,SBPL,SBRF,SBKG,SBJP,SBJU,SBNT,SBMS,SBFZ,SBTE,SBPB,SBSL,SBIZ,SBMA,SBCJ,SBPJ,SBBE,SBSN,SBHT,SBMQ,SBEG,SBTF,SBTT,SBBV,SBPV,SBJI,SBVH,SBRB,SBCZ,SBCT,SBLO,SBMG,SBCA,SBTD,SBGU,SBFI,SBFL,SBJV,SBNF,SBCH,SBLJ,SBCM,SBPA,SBCX,SBPF,SBSM,SBUG,SBBG,SBPK,SBFN&format=json",
    "http": 200,
    "trecho": "[{\"icaoId\":\"SBAF\",\"dbPopTime\":\"2026-12-26T19:09:21.323Z\",\"bulletinTime\":\"2026-12-26T06:00:00.000Z\",\"issueTime\":\"2026-12-26T03:00:00.000Z\",\"validTimeFrom\":1798264800,\"validTimeTo\":1798308000,\"rawTAF\":\""
-  },
-  {
-   "url": "https://api-redemet.decea.mil.br/mensagens/metar/SBDB?api_key=***",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"6692cf099fa62f38d9e2e958d4289b6a\"\n}"
-  },
-  {
-   "url": "https://api-redemet.decea.mil.br/mensagens/metar/SBDB?api_key=***&data_ini=2026122614&data_fim=2026122620",
-   "http": 401,
-   "trecho": "{\n  \"message\":\"Invalid authentication credentials\",\n  \"request_id\":\"c188a31ee4bbcf1b76789172c7fec435\"\n}"
   }
  ],
  "teste_chave": [
-  401,
-  401,
-  401,
-  401
+  "fetch failed",
+  "fetch failed",
+  "fetch failed",
+  "fetch failed"
  ],
- "gerado": "2026-12-26T20:37:50.339Z"
+ "gerado": "2026-12-27T01:14:03.408Z"
 }
